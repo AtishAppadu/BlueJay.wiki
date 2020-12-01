@@ -57,31 +57,35 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 *The student must complete the following black box tests.  The actual product and id can be changed*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added |  | |
-| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
-| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  | |
-| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
-| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | |
-| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message |  |  |
-| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
-| 08 | Remove Product | id = 113| Product removed |  | |
-| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
-| 10 | Print All Products | Print Chosen | 4 products listed |  | |
-| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 |  | |
-| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
-| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |  | |   
-| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
-| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
-| 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
-| 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
+| 01 | Add Product | id = 111,<br/> Name = "Razer Ornata" | Product added | Product has been added  |Function works as expected however there are no indicators whether a product has been added example "Product has been added" |
+| 02 | Add Product | id = 112,<br/> Name = "Razer BlackWidow Keyboard" | Product added | Product has been added  | When entering a ID number such as 155, an error comes up however when using an ID such as 112/113/114 it works as it should be. |
+| 03 | Add Product | id = 113,<br/> Name = "Razer Tournament Keyboard" | Product added | Product has been added  |Works as expected although same issues persist as Task 1 for add product |
+| 04 | Add Product | id = 114,<br/> Name = "Razer Mini Huntsman Keyboard" | Product added | Product has been added |Works as expected although same issues persist as Task 1 for add product |
+| 05 | Add Product | id = 120,<br/> Name = "Razer Siren Mic" | Product added | Product Has been added  |Works as expected although same issues persist as Task 1 for add product |
+| 06 | Add Product<br/>(duplicate ID) | id = 101,<br/> name = "New Product" | Error Message |  |  |
+| 07 | Add Product<br/>(blank name) | id = 111,<br/> name = "" | Error Message |  | |
+| 08 | Remove Product | id = 101| Product is removed | Product removed |The remove function works as expected |
+| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | No error Message appeared | |
+| 10 | Print All Products | Print Chosen | 10 products listed | All products has been listed | |
+| 11 | Deliver Product | id = 101,<br/> amount = 5 | quantity = 5 | Items Delivered |Function works fine |
+| 12 | Deliver Product<br/>(-ve amount) | id = 102,<br/>amount = -4 | Error Message | Doesn't Show error message | It doesn't add to the stock however there are no error message |
+| 13 | Sell Product | id = 101,<br/> amount = 4 | quantity = 10 | Works Fine | There is not message that shows whether an Item has been sold |   
+| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 | Works fine |There is not message that shows whether an Item has been sold  |   
+| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message | function works as expected  | There are no error messages |   
+| 16 | Search Product | name = "Razer" | 1 Product Listed | Product has not been listed  |Error in coding, the function does not allow the listed products to be printed |
+| 17 | Low Stock | amount = 2 | 3 Products Listed | No products has been listed | Error in code, doesn't allow the products to be listed |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 7.txt]()   
-[Tests 8 to 17.txt]()   
+[Tests 1 to 11.txt](https://github.com/AtishAppadu/BlueJay/blob/master/app05-stock/App%205%20TEST%201-11)   
+[Tests 12 to 17.txt](https://github.com/AtishAppadu/BlueJay/blob/master/app05-stock/APP%205%20TEST%2011-17)   
 
 ## Evaluation (10  Marks)
-* Stock manager provide access to the Stock ArrayList
+* Bluejay is highly unpractical as it can be very confusing when looking at codes and changing codes 
+* There are a lot of Bugs and issues with the program such as when a code have been written correctly and it still won't compile inside the editor which then the user would have to look at the Classes menu and compile it from there. 
+* The error messages when a code is written in a different way is very unclear and not at all helpful when trying to fix the codes. 
+* Related to the error point, the syntax is very weak when going back to fix the written code. 
+* The appearance of BlueJay is very clunky looking and not at all easy to understand when looking at it the first time, makes it harder for people who are not used the program struggle. 
 
 
 
